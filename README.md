@@ -38,7 +38,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **PNI Page Split Project**
 - **SI 1 – AB Testing**
 - **AMS Release Project Support**
-- **Final Regression Support** for R5.1, R6.0, and R6.1[cite: 1]
+- **Final Regression Support** for R5.1, R6.0, and R6.1
 
 ## 💼 Professional Expertise & Responsibilities
 
