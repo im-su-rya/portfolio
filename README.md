@@ -14,7 +14,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **Specialization:** Guidewire PolicyCenter, Digital & Agency Portals, and Cloud Upgrade Migration
 - **Testing Expertise:** Functional, Manual, SIT, Regression, UAT, E2E & API/Integration Testing
 - **AI Credentials:** Claude Certified Associate & Certified Generative AI Tester
-- **Education:** B.E. – Computer Science Engineering (2019 – 2023), Panimalar Institute of Technology (Anna University)[cite: 1, 2]
+- **Education:** B.E. – Computer Science Engineering (2019 – 2023), Panimalar Institute of Technology (Anna University)
 
 ## 🛠️ Technical Skills
 
