@@ -25,7 +25,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **Test Management & Tools:** JIRA, ServiceNow, RTM Maintenance
 - **Automation Support:** ATOP, AMIGO (In-house tools for Test Design & Execution support)
 - **Methodologies & Environment:** Agile / Scrum, Windows, Mac OS, Client-Server Architecture
-- **AI & Productivity:** Claude, ChatGPT, GitHub Copilot, Microsoft Copilot, AI-assisted Test Design & Documentation[cite: 1]
+- **AI & Productivity:** Claude, ChatGPT, GitHub Copilot, Microsoft Copilot, AI-assisted Test Design & Documentation
 
 ## 📁 Key Projects (AAA – The Auto Club Group)
 
