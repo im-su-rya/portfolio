@@ -53,7 +53,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 
 ### Certifications
 - **Claude Certified Associate – Foundations** *(Anthropic, August 2026)*
-- **Certified Generative AI Tester** *(Tricentis Shift Sync, February 2026)*[cite: 2]
+- **Certified Generative AI Tester** *(Tricentis Shift Sync, February 2026)*
 
 ### Awards & Recognition
 - **Pinnacle Award** *(November 2026 – Q3 2026)* – Outstanding performance, delivery excellence, and ownership in the ACG account
