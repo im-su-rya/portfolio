@@ -62,7 +62,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **Rockstar of the Month** *(September 2025)* – Outstanding contribution and excellence in project delivery
 - **Client-Level Recognition** *(May 2025)* – Independently completing the Meemic – One ACG AEM Migration project end-to-end from a QA perspective
 - **Client-Level Appreciation** *(November–December 2024)* – Successful and timely delivery of the R5.0 project
-- **Star Performer Award** *(July 2024 – Q2 2024)* – Recognized within two months of joining ACG under the H&I Vertical[cite: 2]
+- **Star Performer Award** *(July 2024 – Q2 2024)* – Recognized within two months of joining ACG under the H&I Vertical
 
 ## 📂 Portfolio Contents
 
