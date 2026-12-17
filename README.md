@@ -47,7 +47,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **Test Design & Execution:** Requirement analysis, test case authoring/review, and maintaining Traceability Matrices (RTM)
 - **Defect & Stakeholder Management:** Collaborating with Developers, Business Analysts, and client stakeholders to analyze, track, and resolve defects within timelines
 - **Digital-First & AI-Native QA:** Applying Generative AI for test design, QA productivity, and continuous quality improvement
-- **Mentoring & Process Improvement:** Mentoring junior testers and driving improvements in testing efficiency and release quality[cite: 1, 2]
+- **Mentoring & Process Improvement:** Mentoring junior testers and driving improvements in testing efficiency and release quality
 
 ## 🏆 Certifications & Achievements
 
