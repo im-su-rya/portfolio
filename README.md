@@ -1,6 +1,6 @@
 ## 👋 Welcome to My Professional Portfolio
 
-Hi, I'm **Surya S**, an **Associate Test Lead** and **Software Engineer** at **Hexaware Technologies** with nearly 3 years of experience in Software Testing, specializing in **Guidewire PolicyCenter**, **Digital Portal Functional Testing**, and **Guidewire Cloud Upgrade Migration** for US-based Property & Casualty (P&C) insurance applications[cite: 1].
+Hi, I'm **Surya S**, an **Associate Test Lead** and **Software Engineer** at **Hexaware Technologies** with nearly 3 years of experience in Software Testing, specializing in **Guidewire PolicyCenter**, **Digital Portal Functional Testing**, and **Guidewire Cloud Upgrade Migration** for US-based Property & Casualty (P&C) insurance applications
 
 This repository hosts my professional portfolio, showcasing my technical expertise, QA leadership experience, project portfolio, certifications, achievements, and professional journey.
 
