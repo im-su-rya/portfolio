@@ -12,7 +12,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **Client Account:** AAA – The Auto Club Group (ACG)
 - **Domain:** Property & Casualty (P&C) Insurance (Policy Origination, Pricing & Rating, Endorsements, Renewals & Cancellations)
 - **Specialization:** Guidewire PolicyCenter, Digital & Agency Portals, and Cloud Upgrade Migration
-- **Testing Expertise:** Functional, Manual, SIT, Regression, UAT, E2E & API/Integration Testing
+- **Testing Expertise:** Functional, SIT, Regression, UAT, E2E & API/Integration Testing
 - **AI Credentials:** Claude Certified Associate & Certified Generative AI Tester
 - **Education:** B.E. – Computer Science Engineering (2019 – 2023), Panimalar Institute of Technology (Anna University)
 
