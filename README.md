@@ -23,8 +23,8 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **API & CRM Testing:** API Testing, SOAP UI, Salesforce CRM
 - **Database Testing:** MySQL, DBeaver
 - **Test Management & Tools:** JIRA, ServiceNow, RTM Maintenance
-- **Automation Support:** ATOP, AMIGO (in-house tools for test design & execution support)
-- **Methodologies & Environment:** Agile / Scrum, Windows, macOS, Client-Server Architecture
+- **Automation Support:** ATOP, AMIGO (In-house tools for Test Design & Execution support)
+- **Methodologies & Environment:** Agile / Scrum, Windows, Mac OS, Client-Server Architecture
 - **AI & Productivity:** Claude, ChatGPT, GitHub Copilot, Microsoft Copilot, AI-assisted Test Design & Documentation[cite: 1]
 
 ## 📁 Key Projects (AAA – The Auto Club Group)
