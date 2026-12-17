@@ -19,7 +19,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 ## 🛠️ Technical Skills
 
 - **Guidewire Expertise:** PolicyCenter, Digital Portal, Agency Portal, Guidewire Cloud Upgrade Migration
-- **Software Testing:** Functional Testing, Manual Testing, SIT, Regression, UAT, E2E Testing, Integration Testing, Defect Tracking & Reporting
+- **Software Testing:** Functional Testing, SIT, Regression, UAT, E2E Testing, Integration Testing, Defect Tracking & Reporting
 - **API & CRM Testing:** API Testing, SOAP UI, Salesforce CRM
 - **Database Testing:** MySQL, DBeaver
 - **Test Management & Tools:** JIRA, ServiceNow, RTM Maintenance
