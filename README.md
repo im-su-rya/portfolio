@@ -78,7 +78,7 @@ This repository hosts my professional portfolio, showcasing my technical experti
 - **Portfolio:** [im-su-rya.github.io/portfolio](https://im-su-rya.github.io/portfolio/)
 - **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/surya-s-48a228245/)
 - **GitHub:** [My GitHub Profile](https://github.com/im-su-rya)
-- **Email:** SuryaSuresh4165@gmail.com[cite: 1]
+- **Email:** SuryaSuresh4165@gmail.com
 
 ## 🎯 Career Objective
 
